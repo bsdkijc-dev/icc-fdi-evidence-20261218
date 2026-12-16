@@ -1,0 +1,32 @@
+# Empirical Evidence on International Commercial Courts (ICCs), FDI, and Welfare
+
+**Date:** 2026-12-16  
+**Dataset:** `international-commercial-courts-fdi-evidence` (n = 30 screened studies; 11 courts; World Bank WDI 2000–2025)
+
+## Executive Summary (Q1–Q4)
+
+- **Q1 (Do SICC or other ICCs causally increase FDI?):** **No causal evidence found** (`CAUSAL = 0`). No empirical study isolates the causal effect of the Singapore International Commercial Court (SICC) or any peer ICC on foreign direct investment (FDI). Existing ICC publications are `DESCRIPTIVE` (caseload reports, lawyer surveys, doctrinal comparisons) or `CLAIM` (official speeches).
+- **Q2 (Do ICCs impact domestic welfare—GDP, investment, credit, firm size, employment?):** **No causal evidence found for ICCs** (`CAUSAL = 0`). However, **strong `CAUSAL` evidence exists for domestic court speed and specialized commercial/debt-recovery tribunals** improving credit access, firm size, investment, entrepreneurship, and aggregate productivity ([Ponticelli & Alencar 2016](https://www.kellogg.northwestern.edu/faculty/ponticelli/files/Ponticelli_07_CourtEnforcement_QJE.pdf); [Visaria 2009](https://www.aeaweb.org/articles?id=10.1257/app.1.3.59); [Kondylis & Stein 2023](https://direct.mit.edu/rest/article/105/3/596/106911/The-Speed-of-Justice); [Giacomelli & Menon 2017](https://ideas.repec.org/a/oup/jecgeo/v17y2017i6p1251-1282..html); [Rao et al. 2026](https://www.povertyactionlab.org/sites/default/files/research-paper/Raoetal_Commercial_Courts.pdf); [Chemin 2009](https://ideas.repec.org/a/eee/pubeco/v93y2009i1-2p114-125.html), 2012, 2020; [Lichand & Soares 2014](https://ideas.repec.org/a/ucp/jlawec/doi10.1086-675087.html); [Aberra & Chemin 2021](https://ideas.repec.org/a/eee/deveco/v150y2021ics0304387820301875.html); Boehm & Oberfield 2020).
+- **Q3 (Do ICCs increase net global FDI or merely divert it between countries?):** **No causal evidence found** (`CAUSAL = 0`). No study tests whether ICCs generate net new global FDI versus diverting flows from rival hubs. The closest proxy—[Corcoran & Gillanders (2015)](https://ideas.repec.org/a/spr/weltar/v151y2015i1p103-126.html) (`CORRELATIONAL`)—finds no evidence that neighboring countries' Ease of Doing Business rankings affect a host country's FDI.
+- **Q4 (What is the closest available evidence?):**
+  1. **Arbitration & New York Convention:** [Myburgh & Paniagua (2016)](https://ideas.repec.org/a/ucp/jlawec/doi10.1086-689188.html) (`CAUSAL_WEAK`) find a positive association between access to international commercial arbitration and FDI volume (intensive margin), stronger where domestic institutions are weaker (exact `~2.6x` magnitude unverified from paywalled/restricted full text).
+  2. **International Investment Agreements (IIAs):** A 74-study meta-analysis of 2,107 estimates ([Brada, Drabek & Iwasaki 2021](https://ideas.repec.org/a/bla/jecsur/v35y2021i1p34-70.html), `CORRELATIONAL`) finds that the effect of IIAs on FDI is "so small as to be considered zero," with publication-selection bias favoring positive results.
+  3. **Property Rights vs. Contracting Institutions:** [Acemoglu & Johnson (2005)](https://ideas.repec.org/a/ucp/jpolec/v113y2005i5p949-995.html) (`CAUSAL`, IV) show that property-rights institutions (constraining government expropriation) drive long-run investment and growth, whereas contracting institutions (courts) mainly shape the form of financial intermediation.
+  4. **Contract Enforcement Reviews:** [Aboal, Noya & Rius (2014)](https://www.researchgate.net/publication/263892260_Contract_Enforcement_and_Investment_A_Systematic_Review_of_the_Evidence) (`CORRELATIONAL`) conclude across 1990–2010 studies that "the broadly accepted hypothesis of direct causation is still awaiting strong empirical backing."
+
+## Descriptive ICC Caseload Evidence
+
+- **SICC (Singapore, est. 2015):** 28 cases in 2024 (18 commenced directly in SICC + 10 transferred from the High Court; Business Times / Singapore Law Gazette).
+- **Netherlands Commercial Court (est. 2019):** [WODC (2025)](https://repository.wodc.nl/bitstreams/6e9e39c6-8870-4c7c-9fe2-9f43536f20f6/download) (`DESCRIPTIVE`) documents 37 proceedings in 2019–2024 (11 in 2024 vs. 87 expected), not yet budget-neutral, though 82% of lawyers are satisfied or very satisfied.
+- **China International Commercial Court (est. 2018):** [Nelson (2023)](https://www.govinfo.gov/content/pkg/GOVPUB-Y3_2_C44-PURL-gpo214380/pdf/GOVPUB-Y3_2_C44-PURL-gpo214380.pdf) (`DESCRIPTIVE`, USCC) reports only a handful of cases adjudicated and a largely domestic focus.
+- **Middle East & Central Asia SEZ Courts:** DIFC Courts (Dubai, 2004) reported 650 claims in H1 2025 and 1,509 cases in FY 2025; QICDRC (Qatar, 2009) reported 130 cases filed in 2023 (+120% YoY); AIFC Court + IAC (Kazakhstan, 2018) rose from 5 completed cases in 2019 to 1,000 in 2024.
+- **Brussels International Business Court (BIBC):** Bill submitted in 2018 and subsequently withdrawn after domestic "caviar court" / two-speed justice criticism ([Menon 2023](https://www.judiciary.gov.sg/news-and-resources/news/news-details/chief-justice-sundaresh-menon-7th-international-bar-association-asia-pacific-regional-forum-biennial-conference)).
+
+## Descriptive FDI Trends (Non-Causal Caveat)
+
+Using World Bank WDI (`BX.KLT.DINV.WD.GD.ZS`, downloaded 2026-12-16), 5-year mean FDI net inflows (% of GDP) before vs. after ICC founding show mixed trajectories: Singapore (20.43% to 24.69%), UAE (2.44% to 3.43%), Qatar (4.86% to 0.92%), Kazakhstan (5.30% to 2.60%), Netherlands (17.34% to -12.76%), and China (2.10% to 1.24%). Because ICCs were launched alongside broader financial, tax, and SEZ reforms—and amid global shocks—these descriptive trends are **not** causal evidence.
+
+## Policy Implications for New ICCs (Authors' Analysis)
+
+*Note: This section represents the authors' policy synthesis rather than a direct empirical finding of the cited sources.*
+For jurisdictions considering new international commercial courts (e.g., Indonesia), empirical economics suggests that a standalone English-language enclave court is unlikely to generate measurable FDI on its own if broader property-rights constraints, domestic court backlogs, and cross-border judgment enforcement (e.g., Hague 2005 / NY Convention) remain unaddressed. Domestic judicial speed and predictability—where causal evidence is strongest—should be treated as foundational rather than secondary to an international flagship court.
