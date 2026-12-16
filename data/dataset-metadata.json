@@ -1,0 +1,17 @@
+{
+  "title": "International Commercial Courts, FDI, and Welfare: Empirical Evidence",
+  "id": "<username>/international-commercial-courts-fdi-evidence",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "international commercial courts",
+    "foreign direct investment",
+    "causal inference",
+    "judicial efficiency",
+    "law and economics"
+  ],
+  "description": "Purpose: Verifiable open dataset cataloging empirical, descriptive, and institutional evidence on whether International Commercial Courts (ICCs) such as SICC, DIFC, ADGM, QICDRC, AIFC, CICC, and NCC increase FDI, domestic welfare, or global welfare.\n\nSelection Method: Systematic search across RePEc/IDEAS, AEA, QJE, J-PAL, WODC, USCC, and official court portals, plus re-verification of 25+ seed studies.\n\nSummary of Findings: Zero causal studies show that SICC or any ICC increases FDI or global welfare. Strong causal evidence exists only for domestic court speed/efficiency improving credit, firm size, and productivity (Ponticelli & Alencar 2016; Visaria 2009; Kondylis & Stein 2023; Giacomelli & Menon 2017; Rao et al. 2026).\n\nLimitations: Paywalled full texts are marked 'abstract_only' or 'partial'; FDI panel uses World Bank WDI (no UNCTAD inward stock column); descriptive FDI trends around ICC founding years are NOT causal evidence.\n\nHow to Cite: See CITATION.cff in the accompanying GitHub repository (icc-fdi-evidence)."
+}
