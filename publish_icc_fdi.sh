@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Automated publisher for icc-fdi-evidence -> GitHub, GitHub Pages, and Kaggle.
 # Usage:
-#   KAGGLE_USER=judicialcollege GITHUB_USER=your-github-user REPO_VISIBILITY=private ./publish.sh
+#   KAGGLE_USER=judicialcollege GITHUB_USER=your-github-user REPO_VISIBILITY=private ./publish_icc_fdi.sh
 #
 # Prerequisites:
 #   - GitHub CLI (`gh`) authenticated via `gh auth login` (or GITHUB_TOKEN exported)
